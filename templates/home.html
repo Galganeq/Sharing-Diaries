@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+
+    {% block content %}
+
+        {% if user %}
+            <p class="hh">Welcome, {{ user }}!</p>
+
+            <p class="h">Here you will find all of the post you have written.</p>
+
+            <div class="container">
+            {%for post in posts %}
+                <a href="/post/{{post.0}}">
+                <div class="post">
+                    <div class="signtime">
+                        <p class="signature">{{post.4}}</p>
+                        <p class="time">{{post.5}}</p>
+                    </div>
+                        <h2>{{post.2}}</h2>
+                        <p>{{post.3}}</p>
+                </div>
+                </a>
+            {% endfor %}
+                    
+            </div>
+        {% endif %}
+
+    
+
+    {% endblock %}
+
+

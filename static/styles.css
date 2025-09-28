@@ -1,0 +1,304 @@
+.introduction{
+    color: rgb(136, 206, 25);
+    font-size: 1500%;
+    text-align: center;
+    margin:auto;
+}
+
+body {
+    background-image: url("engin-akyurt-HEMIBJ8QQuA-unsplash.jpg");
+}
+
+.contentt {
+    color: black;
+    font-size: 300%;
+    text-align: center;
+    margin-top: 2%;
+}
+
+
+@media only screen and (max-width: 425px) {
+
+    .introduction {
+
+        font-size: 750%;
+    }
+
+   
+}
+
+
+.PassChange {
+    margin: auto;
+}
+
+.explanation {
+    background-color: rgba(143, 22, 22, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    margin: auto;
+}
+
+.register{
+    text-align: center;
+    position: relative;
+    margin-top: 3%;
+    font-size: 200%;
+
+    }
+
+#register {
+    background-color: seagreen;
+
+}
+
+.regbutton {
+    position: absolute;
+    left: 50%;
+    top: 190%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    font-size: 200%;
+    text-align: center;
+    font-weight: 150%;
+    color: rgb(255, 255, 255);
+}
+
+.logn {
+    position: relative;
+    margin-top: 10%;
+}
+
+.forum {
+    color: rgb(136, 206, 25);
+    font-size: 1500%;
+    text-align: center;
+    margin:auto;
+}
+
+.post {
+    background-color: rgba(143, 22, 22, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    margin: auto;
+    width: 80%;
+    height: 1562.5%;
+    margin-top: 20px;
+    border: 4px solid rgb(136, 206, 25);
+}
+
+@media only screen and (max-width: 425px) {
+
+    .post {
+    width: 99%;
+    
+    }
+    .forum {
+    
+    font-size: 750%;
+    }
+
+}
+
+@media only screen and (max-width: 320px) {
+
+    .forum {
+        font-size: 625%;
+    }
+
+}
+
+
+.er {
+    color: red;
+    font-size: 300%;
+    text-align: center;
+    margin:auto;
+    margin-top: 20%;
+    background-image: url("240_F_177436300_PN50VtrZbrdxSAMKIgbbOIU90ZSCn8y3.jpg");
+    max-width: fit-content;
+    min-height: 156.25%;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 200%;
+}   
+
+.centeredd {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 200%;
+} 
+
+
+.container {
+  position: relative;
+  text-align: center;
+  color: rgb(231, 8, 8);
+  margin-top: 10%;
+  max-width: fit-content;
+}
+
+.hh{
+    color: rgb(136, 206, 25);
+    text-align: center;
+    margin:auto;
+    margin-top: 2%;
+    font-size: 500%;
+}
+
+@media only screen and (max-width: 320px) {
+
+
+    .hh {
+        font-size: 400%;
+    }
+}
+
+.h{
+
+    color: rgb(136, 206, 25);
+    text-align: center;
+    margin:auto;
+    margin-top: 2%;
+    font-size: 300%;
+}
+
+.signature {
+    display: inline-block;
+    /*position: relative;
+    color: rgb(184, 13, 13);*/
+    font-size: 200%;
+    /*border: 4px solid rgb(136, 206, 25);*/
+
+}
+.time{
+    /*border: 4px solid rgb(136, 206, 25);*/
+    font-size: 200%;
+    display: inline-block;
+    color: rgb(146, 132, 9);
+}
+
+
+
+.btn.btn-primary {
+    background-color: rgb(136, 206, 25);
+    border-color: rgb(79, 119, 14);
+}
+.signtime {
+    position: relative;
+    max-width: fit-content;
+}
+
+.comment {
+    background-color: rgba(143, 22, 22, 0.8);
+    padding: 1%;
+    border-radius: 10px;
+    margin: auto;
+    width: 80%;
+    margin-top: 1%;
+    border: 4px solid rgb(136, 206, 25);
+}
+
+.rgstr {
+
+    color: black;
+    font-size: 300%;
+    text-align: center;
+    margin-top: 2%
+}
+
+
+a:link {
+    color: rgb(136, 206, 25);
+}
+a:visited {
+    color: rgb(136, 206, 25);
+}
+a:hover {
+  color: rgb(136, 206, 25);
+  text-decoration: none;
+  /*background-color: darkgoldenrod;*/ 
+  
+}
+
+/*tu zrobiłem width na 100%*/
+.navbar {
+    background-color: rgba(30, 110, 5, 0.664);
+    width: 100%;
+}
+
+
+.navbar-toggler {
+    color: rgb(136, 206, 25); /* Change text color */
+    font-size: 100%; /* Change font size */
+    font-weight: bold; /* Make text bold */
+    position:relative;
+    margin-right: 2%;
+
+}
+
+
+
+
+.txt {
+    color: #1a1711;
+    font-size: 150%;
+}
+
+
+
+.tst {
+    display: inline-block;
+    /*position: relative;
+    color: rgb(184, 13, 13);*/
+    font-size: 200%;
+
+}
+.tst1{
+    font-size: 200%;
+    display: inline-block;
+    position:relative;
+    left: 75%;     
+}
+
+@media only screen and (max-width: 1024px) {
+
+
+    .tst1 {
+        left: 52%;
+    }
+}
+
+
+@media only screen and (max-width: 768px) {
+  .tst1 {
+    left: 35%;
+  }
+  
+}
+
+@media only screen and (max-width: 425px) {
+
+
+    .tst1 {
+        left: 26%;
+    }
+}
+
+@media only screen and (max-width: 375px) {
+
+
+    .tst1 {
+        left: 16%;
+    }
+}
+
+
+
+
